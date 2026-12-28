@@ -1,5 +1,5 @@
 asgiref==3.9.1
-Django==5.2.6
+Django==5.2.20
 django-tables2==2.7.5
-python-dotenv==1.1.1
-sqlparse==0.5.3
+python-dotenv==1.2.2
+sqlparse==0.6.1
